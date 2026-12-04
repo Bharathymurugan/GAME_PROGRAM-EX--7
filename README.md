@@ -46,7 +46,8 @@ cast output to Object Value.
 
 ### Behaviour Tree
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 191656" src="https://github.com/user-attachments/assets/a0a62a4f-6c3f-4bc7-9eb2-449a17bfc231" />
+<img width="1335" height="847" alt="Screenshot 2026-12-03 191656" src="https://github.com/user-attachments/assets/64077949-97f6-4e73-bdf5-2960032d152c" />
+
 
 ## Result:
 Thus, AI chasing behaviour was successfully implemented in Unreal Engine using AI Perception, Blackboard and Behaviour Tree.
